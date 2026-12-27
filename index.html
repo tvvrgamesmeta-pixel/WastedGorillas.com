@@ -19,10 +19,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="upgrade.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
+<svg class="blood" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+
 <header class="hero">
   <img class="wall" src="img/hero.webp" width="2400" height="1350" alt="The Butcher, a rotting gorilla, smashing out of an old TV in a wall of dead TVs" fetchpriority="high">
   <nav aria-label="Page">
@@ -40,18 +41,20 @@
     <p class="date"><strong id="when">Out January 7, 2027</strong> on Meta Quest and SteamVR</p>
     <div class="act">
       <a class="button" href="#trailer">Watch the trailer</a>
-      <p class="count" id="count" hidden></p>
-    </div>
+      </div>
+    <p class="count" id="count" role="timer" hidden></p>
   </div>
 </header>
+
 <main id="main">
   <section class="trailer" id="trailer">
-    <a class="video" id="video" href="https://youtu.be/fd_lCS3eRKg">
+    <a class="video" id="video" href="https://youtu.be/fd_lCS3eRKg" aria-label="Play the trailer. It has flashing lights and a loud scream.">
       <img src="img/poster.jpg" width="1280" height="720" alt="The trailer: the Butcher looming behind a scared gorilla, with the words It's behind you">
       <span class="go">Play trailer</span>
     </a>
     <p class="warn">Blood, flashing lights and one very loud scream. <a href="https://youtu.be/fd_lCS3eRKg" target="_blank" rel="noopener">Watch it on YouTube</a></p>
   </section>
+
   <section class="monsters" id="monsters">
     <div class="set">
       <div class="tv">
@@ -61,6 +64,7 @@
           <img src="img/wailer.webp" width="1000" height="800" alt="The Wailer: a pale thing with long black hair and a jaw that hangs to its chest">
           <img src="img/stitch.webp" width="1000" height="800" alt="Stitch: a huge gorilla with a second head sewn to its shoulder">
           <img src="img/hollow.webp" width="1000" height="800" alt="The Hollow: a burnt skeleton with a crown of spikes">
+          <video muted playsinline preload="none" aria-hidden="true"></video>
           <canvas width="160" height="128" aria-hidden="true"></canvas>
         </div>
         <img class="case" src="img/tv.webp" width="1260" height="1400" alt="">
@@ -85,10 +89,11 @@
       </div>
     </div>
   </section>
+
   <section class="modes" id="modes">
     <div class="in">
       <h2>What’s on tonight</h2>
-      <p class="sub">Press the menu button on your left controller to pick. If half the room picks the same mode, it starts.</p>
+      <p class="sub">Press the menu button on your left controller and pick one. It takes you to a public room playing that mode. In your own private room, you choose for everyone.</p>
       <dl>
         <div><dt>Normal</dt><dd>The Butcher hunts everyone. Every room starts here.</dd></div>
         <div><dt>Be the Monster</dt><dd>One of you is the monster. Vote on the map and pick from all five.</dd></div>
@@ -100,19 +105,21 @@
       </dl>
     </div>
   </section>
+
   <section class="maps" id="maps">
-    <h2>Nowhere has windows</h2>
-    <figure class="big"><img loading="lazy" src="img/map-lab.webp" width="1600" height="900" alt="A gorilla looking up at a body hanging in a green tiled hall"><figcaption><strong>Slaughter Lab</strong> Meat hooks, cells and a boiler room.</figcaption></figure>
-    <figure><img loading="lazy" src="img/map-ward.webp" width="1280" height="720" alt="A dark hospital ward with a shape behind a torn curtain"><figcaption><strong>Blood Ward</strong> Check behind the curtains.</figcaption></figure>
-    <figure><img loading="lazy" src="img/map-sewer.webp" width="1280" height="720" alt="The Hollow filling a rusty sewer tunnel"><figcaption><strong>The Sewer</strong> Low ceiling, bad light.</figcaption></figure>
+    <div class="top"><h2>Nowhere has windows</h2><button class="button plain" id="lights" type="button" hidden>Turn the lights on</button></div>
+    <figure class="big"><div class="room"><img loading="lazy" src="img/map-lab.webp" width="1600" height="900" alt="A gorilla looking up at a body hanging in a green tiled hall"></div><figcaption><strong>Slaughter Lab</strong> Meat hooks, cells and a boiler room.</figcaption></figure>
+    <figure><div class="room"><img loading="lazy" src="img/map-ward.webp" width="1280" height="720" alt="A dark hospital ward with a shape behind a torn curtain"></div><figcaption><strong>Blood Ward</strong> Check behind the curtains.</figcaption></figure>
+    <figure><div class="room"><img loading="lazy" src="img/map-sewer.webp" width="1280" height="720" alt="The Hollow filling a rusty sewer tunnel"></div><figcaption><strong>The Sewer</strong> Low ceiling, bad light.</figcaption></figure>
   </section>
+
   <section class="play">
     <div class="row">
       <img loading="lazy" src="img/lobby.webp" width="1600" height="900" alt="Five gorillas in a tiled room wearing a halo, a crown, a top hat, a killer mask and horns">
       <div>
         <h2>Bring nine friends</h2>
         <p>Up to 10 players in a room, with voice chat that comes from their mouths. Every room has a code, even public ones, so anyone can join you.</p>
-        <p>Playing earns TEETH. Spend them on horns, a killer mask, or a cleaver in the head.</p>
+        <p>Your TEETH build up over time. Spend them on horns, a killer mask, or a cleaver in the head.</p>
       </div>
     </div>
     <div class="row flip">
@@ -124,6 +131,7 @@
       </div>
     </div>
   </section>
+
   <section class="get" id="get">
     <h2 id="getit">Out January 7, 2027</h2>
     <p>For Meta Quest 2, 3, 3S and Pro, and for PC VR headsets through SteamVR.</p>
@@ -135,12 +143,12 @@
     </div>
   </section>
 </main>
+
 <footer>
   <p>Made by TvmanStudios. Contains blood, gore, flashing lights and jump scares.</p>
   <p>Wasted Gorillas is a fan game inspired by Gorilla Tag. It is not made by, endorsed by or connected to Another Axiom.</p>
 </footer>
 <script src="links.js"></script>
 <script src="script.js"></script>
-<script src="upgrade.js"></script>
 </body>
 </html>
