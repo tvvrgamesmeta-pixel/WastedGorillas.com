@@ -1,0 +1,60 @@
+/* Wasted Gorillas visual upgrade. Load AFTER style.css. */
+:root { --red-bright:#ff4637; }
+::selection { background:var(--red); color:#fff; }
+html { scroll-padding-top:2rem; }
+body { background:var(--dark); }
+.hero::before { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 80% 40%,transparent 30%,#0b060570 100%); }
+.home { letter-spacing:.04em; text-shadow:0 2px 18px #000; }
+.jump a { position:relative; }
+.jump a::after { content:""; position:absolute; left:0; right:100%; bottom:.25rem; height:2px; background:var(--red-bright); transition:right .2s ease; }
+.jump a:hover::after,.jump a:focus-visible::after { right:0; }
+h1 { letter-spacing:-.025em; }
+h1 span { text-shadow:0 3px 0 #520b07,0 12px 35px #e01b0c45; }
+.lead { text-shadow:0 2px 12px #000; }
+.button,.go { box-shadow:0 4px 0 #5d0b06,0 14px 32px #0006; transition:background .2s,transform .2s,box-shadow .2s; }
+.button:hover,.button:focus-visible { background:var(--red-bright); transform:translateY(-3px); box-shadow:0 7px 0 #5d0b06,0 20px 36px #e01b0c35; }
+.button:active { transform:translateY(1px); box-shadow:0 2px 0 #5d0b06; }
+.button.plain:hover,.button.plain:focus-visible { background:#fff; }
+.video { overflow:hidden; border:1px solid #efe6cf36; box-shadow:0 0 0 7px #1c0f0b,0 24px 70px #000b; }
+.video img { object-fit:cover; transition:transform .55s ease,filter .55s ease; }
+.video:hover img { transform:scale(1.025); filter:brightness(.78); }
+.video:hover .go { background:var(--red-bright); }
+.go { z-index:1; }
+.monsters { position:relative; }
+.tv { filter:drop-shadow(0 25px 40px #000c); }
+.screen { box-shadow:inset 0 0 30px #000,0 0 28px #c02b181f; }
+.screen img { transition:opacity .15s linear; }
+.screen::after { pointer-events:none; }
+.knobs:focus-visible { outline:3px solid var(--ice); outline-offset:5px; }
+.channels button { position:relative; }
+.channels button[aria-pressed=true] { text-shadow:0 0 20px #ff4a3850; }
+.channels button[aria-pressed=true]::before { content:""; position:absolute; left:0; top:35%; bottom:35%; width:3px; background:var(--red-bright); }
+.modes dl div { border-left:3px solid transparent; transition:background .2s,border-color .2s; }
+.modes dl div:hover { background:#17626b; border-left-color:var(--ice); }
+.maps figure { overflow:hidden; }
+.maps figure img { transition:transform .45s ease,filter .45s ease; }
+.maps figure:hover img { transform:scale(1.025); filter:contrast(1.07); }
+.maps figcaption { padding-bottom:.5rem; }
+.row img { filter:saturate(.88); }
+.get { background:linear-gradient(125deg,#b91309,var(--red) 55%,#821109); }
+.get h2 { text-shadow:0 5px 0 #710e08; }
+.get .button:hover,.get .button:focus-visible { background:#24100d; }
+.get .button.plain:hover,.get .button.plain:focus-visible { background:#fff; color:#0b0605; }
+@media(max-width:52rem) {
+  .jump { flex-wrap:wrap; justify-content:flex-end; }
+  .pitch { max-width:100%; }
+  .trailer { padding-bottom:4rem; }
+  .go { right:.65rem; bottom:.65rem; padding:.65rem 1rem; }
+  .maps figure:hover img { transform:none; }
+}
+@media(max-width:28rem) {
+  nav { align-items:flex-start; }
+  .home { font-size:1.1rem; }
+  .jump { gap:.65rem; font-size:.9rem; }
+  .act .button { width:100%; text-align:center; }
+  .get .button { width:100%; text-align:center; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .button,.go,.video img,.maps figure img,.screen img,.jump a::after { transition:none!important; }
+  .button:hover,.button:focus-visible,.video:hover img,.maps figure:hover img { transform:none; }
+}

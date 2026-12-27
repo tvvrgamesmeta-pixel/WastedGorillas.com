@@ -14,7 +14,6 @@ strong { font-weight: 600; }
 :focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; }
 .skip { position: absolute; left: 1rem; top: -4rem; z-index: 9; background: var(--cream); color: var(--dark); padding: .6rem 1rem; }
 .skip:focus { top: 1rem; }
-
 .hero { position: relative; min-height: min(100svh, 62rem); display: flex; flex-direction: column; overflow: hidden; isolation: isolate; }
 .wall { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 78% 50%; z-index: -2; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0b0605e0 0%, #0b0605b0 38%, #0b060500 62%), linear-gradient(0deg, var(--dark) 0%, #0b060500 26%), linear-gradient(180deg, #0b0605c0, #0b060500 18%); }
@@ -35,14 +34,12 @@ h1 span { display: block; color: var(--red); }
 .button.plain { background: var(--cream); color: var(--dark); }
 .button.plain:hover { background: #fff; }
 [hidden] { display: none !important; }
-
 .trailer { padding: 3rem var(--side) 6rem; }
 .video { display: block; position: relative; max-width: 75rem; margin: 0 auto; aspect-ratio: 16 / 9; background: #000; }
 .video img, .video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .go { position: absolute; right: 1.2rem; bottom: 1.2rem; background: var(--red); color: #fff; font-weight: 600; padding: .85rem 1.5rem; border-radius: .3rem; transition: background .15s; }
 .video:hover .go { background: #b91206; }
 .warn { max-width: 75rem; margin: .8rem auto 0; color: var(--dim); font-size: 1rem; }
-
 .monsters { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 5rem); align-items: center; padding: 3rem var(--side) 7rem; background: radial-gradient(60% 60% at 30% 55%, #4a0d06, #0b060500); }
 .tv { position: relative; width: 100%; max-width: 44rem; margin: 0 auto; }
 .case { position: relative; width: 100%; pointer-events: none; }
@@ -59,7 +56,6 @@ h1 span { display: block; color: var(--red); }
 .about { display: grid; }
 .about p { grid-area: 1 / 1; visibility: hidden; max-width: 46ch; }
 .about p.on { visibility: visible; }
-
 .modes { background: var(--teal); }
 .modes .in { padding: 5.5rem var(--side) 6rem; }
 .sub { max-width: 52ch; margin: 1rem 0 2.4rem; color: #cfe6e2; }
@@ -67,14 +63,12 @@ dl { display: grid; gap: 4px; }
 dl div { display: grid; grid-template-columns: minmax(13rem, 24rem) 1fr; gap: .4rem 2rem; align-items: baseline; background: var(--teal2); padding: 1rem 1.3rem; }
 dt { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 dd { max-width: 60ch; }
-
 .maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem clamp(1rem, 2.5vw, 2.4rem); padding: 6.5rem var(--side) 5rem; }
 .maps h2, .maps .big { grid-column: 1 / -1; }
 .maps img { width: 100%; }
 .maps .big img { aspect-ratio: 21 / 9; object-fit: cover; object-position: 50% 45%; }
 figcaption { margin-top: .8rem; color: var(--dim); }
 figcaption strong { color: var(--cream); display: block; font-size: 1.25rem; }
-
 .play { padding: 2rem 0 5rem; }
 .row { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; }
 .row img { width: 100%; height: 100%; min-height: 24rem; object-fit: cover; }
@@ -83,7 +77,6 @@ figcaption strong { color: var(--cream); display: block; font-size: 1.25rem; }
 .row h2 { font-size: clamp(2.1rem, 4vw, 3.5rem); }
 .flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
 .flip img { order: 2; }
-
 .get { background: var(--red); color: #fff; padding: 5.5rem var(--side); }
 .get h2 { font-size: clamp(3rem, 9vw, 8rem); }
 .get p { margin-top: 1rem; font-size: 1.25rem; font-weight: 600; max-width: 46ch; }
@@ -94,7 +87,6 @@ figcaption strong { color: var(--cream); display: block; font-size: 1.25rem; }
 .get .button.plain { background: #fff; }
 footer { padding: 2.5rem var(--side) 3.5rem; color: var(--dim); font-size: 1rem; }
 footer p { max-width: 75ch; margin-bottom: .5rem; }
-
 @media (max-width: 52rem) {
   .jump { gap: 1.1rem; font-size: 1rem; }
   .jump a:nth-child(n+3) { display: none; }
