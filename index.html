@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasted Gorillas: multiplayer VR horror</title>
+<meta name="description" content="A multiplayer VR horror game where your arms are your legs, until something rips them off. Out January 7, 2027 on Meta Quest and SteamVR.">
+<link rel="canonical" href="https://wastedgorillas.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wastedgorillas.com/">
+<meta property="og:title" content="Wasted Gorillas">
+<meta property="og:description" content="Multiplayer VR horror. Out January 7, 2027 on Meta Quest and SteamVR.">
+<meta property="og:image" content="https://wastedgorillas.com/img/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0605">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="hero">
+  <img class="wall" src="img/hero.webp" width="2400" height="1350" alt="The Butcher, a rotting gorilla, smashing out of an old TV in a wall of dead TVs" fetchpriority="high">
+  <nav aria-label="Page">
+    <a class="home" href="#top">TvmanStudios</a>
+    <div class="jump">
+      <a href="#trailer">Trailer</a>
+      <a href="#monsters">Monsters</a>
+      <a href="#modes">Gamemodes</a>
+      <a href="#maps">Maps</a>
+    </div>
+  </nav>
+  <div class="pitch" id="top">
+    <h1>Wasted <span>Gorillas</span></h1>
+    <p class="lead">A multiplayer VR horror game where your arms are your legs, until something rips them off.</p>
+    <p class="date"><strong id="when">Out January 7, 2027</strong> on Meta Quest and SteamVR</p>
+    <div class="act">
+      <a class="button" href="#trailer">Watch the trailer</a>
+      <p class="count" id="count" hidden></p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="trailer" id="trailer">
+    <a class="video" id="video" href="https://youtu.be/fd_lCS3eRKg">
+      <img src="img/poster.jpg" width="1280" height="720" alt="The trailer: the Butcher looming behind a scared gorilla, with the words It's behind you">
+      <span class="go">Play trailer</span>
+    </a>
+    <p class="warn">Blood, flashing lights and one very loud scream. <a href="https://youtu.be/fd_lCS3eRKg" target="_blank" rel="noopener">Watch it on YouTube</a></p>
+  </section>
+
+  <section class="monsters" id="monsters">
+    <div class="set">
+      <div class="tv">
+        <div class="screen">
+          <img class="on" src="img/butcher.webp" width="1000" height="800" alt="The Butcher: a torn, bloody gorilla with red eyes and long yellow fangs">
+          <img src="img/skitter.webp" width="1000" height="800" alt="Skitter: a skinned red spider with a mouth full of teeth">
+          <img src="img/wailer.webp" width="1000" height="800" alt="The Wailer: a pale thing with long black hair and a jaw that hangs to its chest">
+          <img src="img/stitch.webp" width="1000" height="800" alt="Stitch: a huge gorilla with a second head sewn to its shoulder">
+          <img src="img/hollow.webp" width="1000" height="800" alt="The Hollow: a burnt skeleton with a crown of spikes">
+          <canvas width="160" height="128" aria-hidden="true"></canvas>
+        </div>
+        <img class="case" src="img/tv.webp" width="1260" height="1400" alt="">
+        <button class="knobs" type="button" aria-label="Next channel"></button>
+      </div>
+    </div>
+    <div class="who">
+      <h2>Five things want you dead</h2>
+      <div class="channels" role="group" aria-label="Pick a monster">
+        <button type="button" aria-pressed="true">The Butcher</button>
+        <button type="button" aria-pressed="false">Skitter</button>
+        <button type="button" aria-pressed="false">The Wailer</button>
+        <button type="button" aria-pressed="false">Stitch</button>
+        <button type="button" aria-pressed="false">The Hollow</button>
+      </div>
+      <div class="about" aria-live="polite">
+        <p class="on"><strong>Huge reach.</strong> It drags itself along on its hands and it hears you run. The first catch takes an arm. The next one takes your head.</p>
+        <p><strong>Fast, and jumps far.</strong> The smallest of the five, and the one you will not outrun.</p>
+        <p><strong>Sees through walls.</strong> Hiding does nothing. It already knows which room you picked.</p>
+        <p><strong>Kills in one hit.</strong> No arm first, no second chance. It is slow, so keep moving.</p>
+        <p><strong>Invisible when it holds still.</strong> Only its glow shows. If a corner looks wrong, do not go and check.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="modes" id="modes">
+    <div class="in">
+      <h2>What’s on tonight</h2>
+      <p class="sub">Press the menu button on your left controller to pick. If half the room picks the same mode, it starts.</p>
+      <dl>
+        <div><dt>Normal</dt><dd>The Butcher hunts everyone. Every room starts here.</dd></div>
+        <div><dt>Be the Monster</dt><dd>One of you is the monster. Vote on the map and pick from all five.</dd></div>
+        <div><dt>Russian Roulette</dt><dd>One revolver, one bullet. Take turns at the table.</dd></div>
+        <div><dt>Infection</dt><dd>One touch and you’re one of them.</dd></div>
+        <div><dt>Hot Head</dt><dd>Slap someone to pass them the skull before it blows up.</dd></div>
+        <div><dt>Don’t Move</dt><dd>Race toward the Butcher. Freeze when it looks at you, or lose an arm.</dd></div>
+        <div><dt>Sandbox</dt><dd>Spawn things, throw them, fly, change size or be a monster.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="maps" id="maps">
+    <h2>Nowhere has windows</h2>
+    <figure class="big"><img loading="lazy" src="img/map-lab.webp" width="1600" height="900" alt="A gorilla looking up at a body hanging in a green tiled hall"><figcaption><strong>Slaughter Lab</strong> Meat hooks, cells and a boiler room.</figcaption></figure>
+    <figure><img loading="lazy" src="img/map-ward.webp" width="1280" height="720" alt="A dark hospital ward with a shape behind a torn curtain"><figcaption><strong>Blood Ward</strong> Check behind the curtains.</figcaption></figure>
+    <figure><img loading="lazy" src="img/map-sewer.webp" width="1280" height="720" alt="The Hollow filling a rusty sewer tunnel"><figcaption><strong>The Sewer</strong> Low ceiling, bad light.</figcaption></figure>
+  </section>
+
+  <section class="play">
+    <div class="row">
+      <img loading="lazy" src="img/lobby.webp" width="1600" height="900" alt="Five gorillas in a tiled room wearing a halo, a crown, a top hat, a killer mask and horns">
+      <div>
+        <h2>Bring nine friends</h2>
+        <p>Up to 10 players in a room, with voice chat that comes from their mouths. Every room has a code, even public ones, so anyone can join you.</p>
+        <p>Playing earns TEETH. Spend them on horns, a killer mask, or a cleaver in the head.</p>
+      </div>
+    </div>
+    <div class="row flip">
+      <img loading="lazy" src="img/computer.webp" width="1280" height="720" alt="The old computer in the safe room, with its shop open on screen">
+      <div>
+        <h2>Losing an arm isn’t losing</h2>
+        <p>Push off the floor and walls to run, climb and jump. You start out clean. Then you get caught, or you grab your own arm and pull.</p>
+        <p>Make it back to the safe room and everything grows back.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <h2 id="getit">Out January 7, 2027</h2>
+    <p>For Meta Quest 2, 3, 3S and Pro, and for PC VR headsets through SteamVR.</p>
+    <div class="links">
+      <a class="button" data-link="quest" hidden>Get it for Quest</a>
+      <a class="button" data-link="pc" hidden>Get it for PC VR</a>
+      <a class="button plain" data-link="youtube" hidden>YouTube</a>
+      <a class="button plain" data-link="discord" hidden>Discord</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Made by TvmanStudios. Contains blood, gore, flashing lights and jump scares.</p>
+  <p>Wasted Gorillas is a fan game inspired by Gorilla Tag. It is not made by, endorsed by or connected to Another Axiom.</p>
+</footer>
+<script src="links.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
