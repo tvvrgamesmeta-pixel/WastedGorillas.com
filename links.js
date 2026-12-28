@@ -3,7 +3,7 @@ const LINKS = {
   quest:   "",   // where people get the Quest version
   pc:      "",   // where people get the PC VR version
   youtube: "https://www.youtube.com/@TvmanStudiiosOffcial",
-  discord: "",   // your Discord invite
+  discord: "https://discord.gg/NTBZSXtyHr",   // your Discord invite
 };
 
 // The trailer: the part of its YouTube link after youtu.be/
