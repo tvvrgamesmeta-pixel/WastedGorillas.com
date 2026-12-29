@@ -4,7 +4,7 @@ const keep = (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} };
 // Links from links.js
 all("[data-link]").forEach(a => {
   const url = typeof LINKS === "undefined" ? "" : LINKS[a.dataset.link];
-  if (url) { a.href = url; a.hidden = false; }
+  if (url) { a.href = url; if (!a.matches(".now")) a.hidden = false; } // .now waits for release day
 });
 
 // The loading screen: only on the first visit. It waits for the fonts and the first pictures, but never long.
@@ -64,7 +64,9 @@ const said = "Out " + day.toLocaleDateString("en-US", { month: "long", day: "num
 function tick() {
   const left = Math.ceil((day - Date.now()) / 1000), out = left <= 0;
   all(".release").forEach(e => { const t = out ? "Out now" : said; if (e.textContent !== t) e.textContent = t; });
-  all(".itch").forEach(e => { const t = out ? "Get it" : "See it"; if (e.textContent !== t) e.textContent = t; });
+  all(".soon").forEach(e => { e.hidden = out; });
+  all(".now").forEach(e => { e.hidden = !out || (e.matches("a") && !e.href); });
+  const trailer = $(".act a[href='#trailer']"), get = $(".act .now"); if (trailer && get) trailer.classList.toggle("plain", !get.hidden); // one red button at a time
   if (count) {
     count.hidden = out;
     const two = n => String(n).padStart(2, "0"), days = Math.floor(left / 86400);
