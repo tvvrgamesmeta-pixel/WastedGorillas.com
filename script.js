@@ -64,6 +64,7 @@ const said = "Out " + day.toLocaleDateString("en-US", { month: "long", day: "num
 function tick() {
   const left = Math.ceil((day - Date.now()) / 1000), out = left <= 0;
   all(".release").forEach(e => { const t = out ? "Out now" : said; if (e.textContent !== t) e.textContent = t; });
+  all(".itch").forEach(e => { const t = out ? "Get it" : "See it"; if (e.textContent !== t) e.textContent = t; });
   if (count) {
     count.hidden = out;
     const two = n => String(n).padStart(2, "0"), days = Math.floor(left / 86400);
