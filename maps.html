@@ -63,7 +63,7 @@ if (typeof MAINTENANCE !== "undefined" && MAINTENANCE) {
 
 <main id="main" tabindex="-1">
 <section class="maps" id="maps">
-    <div class="top"><h1>Nowhere has windows</h1><button class="button plain" id="lights" type="button" hidden>Turn the lights on</button></div>
+    <div class="top"><h1>Nowhere has windows</h1><div class="switch"><button class="button plain" id="lights" type="button" hidden>Turn the lights on</button><label id="always" hidden><input type="checkbox"> Always keep them on</label><p class="sr" id="lit" role="status"></p></div></div>
     <figure class="big"><div class="room"><img  src="img/map-lab.webp" srcset="img/map-lab-s.webp 800w, img/map-lab.webp 1600w" sizes="(max-width: 52rem) 70vw, 100vw" width="1600" height="900" alt="A gorilla looking up at a body hanging in a green tiled hall"></div><figcaption><strong>Slaughter Lab</strong> Meat hooks, cells and a boiler room.</figcaption></figure>
     <figure><div class="room"><img loading="lazy" decoding="async" src="img/map-ward.webp" srcset="img/map-ward-s.webp 800w, img/map-ward.webp 1280w" sizes="(max-width: 52rem) 70vw, 50vw" width="1280" height="720" alt="A dark hospital ward with a shape behind a torn curtain"></div><figcaption><strong>Blood Ward</strong> Check behind the curtains.</figcaption></figure>
     <figure><div class="room"><img loading="lazy" decoding="async" src="img/map-sewer.webp" srcset="img/map-sewer-s.webp 800w, img/map-sewer.webp 1280w" sizes="(max-width: 52rem) 70vw, 50vw" width="1280" height="720" alt="The Hollow filling a rusty sewer tunnel"></div><figcaption><strong>The Sewer</strong> Low ceiling, bad light.</figcaption></figure>
@@ -71,7 +71,8 @@ if (typeof MAINTENANCE !== "undefined" && MAINTENANCE) {
 
   <section class="get">
     <h2 class="release">Out January&nbsp;7, 2027</h2>
-    <p>For Meta Quest 2, 3, 3S and Pro, and for PC VR headsets through SteamVR.</p>
+    <p>For Meta Quest 2, 3, 3S and Pro, and for PC VR headsets through SteamVR. <a href="headsets.html">See what you need</a>.</p>
+    <p class="remind soon">Get a reminder on the day: <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wasted%20Gorillas%20is%20out&amp;dates=20270107/20270108&amp;details=Multiplayer%20VR%20horror%20on%20Meta%20Quest%20and%20SteamVR.%20https%3A%2F%2Fwastedgorillas.com" target="_blank" rel="noopener">Google Calendar</a> or <a href="release.ics">Apple, Outlook and others</a>.</p>
     <div class="links">
       <a class="button" data-link="quest" hidden>Get it for Quest</a>
       <a class="button" data-link="pc" hidden>Get it for PC VR</a>
@@ -83,7 +84,8 @@ if (typeof MAINTENANCE !== "undefined" && MAINTENANCE) {
 </main>
 
 <footer>
-  <nav class="small" aria-label="Legal and changelog"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="changelog.html">Changelog</a></nav>
+  <nav class="small" aria-label="More pages"><a href="headsets.html">Headsets and PC specs</a><a href="press.html">Press kit</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="changelog.html">Changelog</a></nav>
+  <p>Questions? Email <a href="mailto:info@wastedgorillas.com">info@wastedgorillas.com</a>.</p>
   <p>Made by TvmanStudios. Contains blood, gore, flashing lights and jump scares.</p>
   <p>Wasted Gorillas is a fan game inspired by Gorilla Tag. It is not made by, endorsed by or connected to Another Axiom.</p>
 </footer>
