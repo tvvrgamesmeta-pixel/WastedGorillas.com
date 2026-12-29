@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Website changelog | Wasted Gorillas</title>
+<meta name="description" content="Every update to wastedgorillas.com, the website of the VR horror game Wasted Gorillas, with version numbers and dates.">
+<link rel="canonical" href="https://wastedgorillas.com/changelog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wasted Gorillas">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://wastedgorillas.com/changelog.html">
+<meta property="og:title" content="Website changelog | Wasted Gorillas">
+<meta property="og:description" content="Every update to wastedgorillas.com, the website of the VR horror game Wasted Gorillas, with version numbers and dates.">
+<meta property="og:image" content="https://wastedgorillas.com/img/share/changelog.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Website changelog, next to the Butcher in an old TV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Website changelog | Wasted Gorillas">
+<meta name="twitter:description" content="Every update to wastedgorillas.com, the website of the VR horror game Wasted Gorillas, with version numbers and dates.">
+<meta name="twitter:image" content="https://wastedgorillas.com/img/share/changelog.jpg">
+<meta name="theme-color" content="#0b0605">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="img/icon.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<script src="status.js"></script>
+<script>
+// Site switched off in status.js? Go to the maintenance page, and remember where the visitor was.
+if (typeof MAINTENANCE !== "undefined" && MAINTENANCE) {
+  try { sessionStorage.setItem("off", location.href); } catch (e) {}
+  location.replace("maintenance.html");
+}
+</script>
+<script>
+// Decides before anything is drawn: the loading screen on the first visit, blood running off after a page change.
+(function (r) {
+  r.classList.add("js");
+  try {
+    var s = sessionStorage, go = s.getItem("go"), seen = s.getItem("seen");
+    s.removeItem("go"); s.setItem("seen", "1");
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!seen) r.classList.add("first"); else if (go) r.classList.add("arrive");
+  } catch (e) {}
+})(document.documentElement);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div class="loader" aria-hidden="true"><div class="level"><svg viewBox="0 0 1000 40" preserveAspectRatio="none"><path d="M0 40V20C80 4 150 4 240 18S420 36 520 20 700 2 790 16 940 30 1000 18V40Z"/></svg></div><p>Wasted <span>Gorillas</span></p></div>
+<div class="curtain" aria-hidden="true"><svg viewBox="0 0 1000 160" preserveAspectRatio="none"><path d="M0 30L23 30Q32 30 32 28.8L32 28.2A16.6 2.49 0 0 1 65 28.2L65 28.8Q65 30 74 30L76 30Q85 30 85 28.8L85 24.2A20.7 3.10 0 0 1 127 24.2L127 28.8Q127 30 136 30L140 30Q149 30 149 28.8L149 23.3A21.0 3.15 0 0 1 191 23.3L191 28.8Q191 30 200 30L204 30Q213 30 213 28.8L213 26.1A18.2 2.72 0 0 1 249 26.1L249 28.8Q249 30 258 30L274 30Q283 30 283 28.8L283 19.6A19.0 2.86 0 0 1 321 19.6L321 28.8Q321 30 330 30L340 30Q349 30 349 28.8L349 28.3A13.6 2.04 0 0 1 376 28.3L376 28.8Q376 30 385 30L417 30Q426 30 426 28.8L426 22.6A17.1 2.56 0 0 1 460 22.6L460 28.8Q460 30 469 30L483 30Q492 30 492 28.8L492 19.0A19.7 2.96 0 0 1 532 19.0L532 28.8Q532 30 541 30L552 30Q561 30 561 28.8L561 20.8A13.0 1.95 0 0 1 587 20.8L587 28.8Q587 30 596 30L612 30Q621 30 621 28.8L621 28.4A19.3 2.89 0 0 1 659 28.4L659 28.8Q659 30 668 30L677 30Q686 30 686 28.8L686 27.2A14.7 2.20 0 0 1 715 27.2L715 28.8Q715 30 724 30L732 30Q741 30 741 28.8L741 15.1A20.1 3.01 0 0 1 782 15.1L782 28.8Q782 30 791 30L794 30Q803 30 803 28.8L803 26.1A20.8 3.12 0 0 1 845 26.1L845 28.8Q845 30 854 30L857 30Q866 30 866 28.8L866 25.4A16.9 2.54 0 0 1 900 25.4L900 28.8Q900 30 909 30L914 30Q923 30 923 28.8L923 22.4A21.1 3.16 0 0 1 965 22.4L965 28.8Q965 30 974 30L1000 30L1000 130L0 130Z"/><path d="M0 129L17 129Q26 129 26 130.2L26 130.5A21.0 3.14 0 0 0 68 130.5L68 130.2Q68 129 77 129L97 129Q106 129 106 130.2L106 130.5A12.8 1.93 0 0 0 131 130.5L131 130.2Q131 129 140 129L158 129Q167 129 167 130.2L167 147.5A12.8 1.93 0 0 0 193 147.5L193 130.2Q193 129 202 129L217 129Q226 129 226 130.2L226 138.7A16.2 2.43 0 0 0 258 138.7L258 130.2Q258 129 267 129L288 129Q297 129 297 130.2L297 131.1A12.9 1.94 0 0 0 323 131.1L323 130.2Q323 129 332 129L364 129Q373 129 373 130.2L373 130.6A18.1 2.71 0 0 0 409 130.6L409 130.2Q409 129 418 129L440 129Q449 129 449 130.2L449 130.9A17.6 2.63 0 0 0 484 130.9L484 130.2Q484 129 493 129L527 129Q536 129 536 130.2L536 150.4A14.7 2.20 0 0 0 565 150.4L565 130.2Q565 129 574 129L599 129Q608 129 608 130.2L608 148.6A13.2 1.98 0 0 0 634 148.6L634 130.2Q634 129 643 129L665 129Q674 129 674 130.2L674 130.5A14.4 2.16 0 0 0 702 130.5L702 130.2Q702 129 711 129L735 129Q744 129 744 130.2L744 137.5A15.7 2.35 0 0 0 775 137.5L775 130.2Q775 129 784 129L789 129Q798 129 798 130.2L798 132.9A19.7 2.96 0 0 0 838 132.9L838 130.2Q838 129 847 129L867 129Q876 129 876 130.2L876 134.6A20.6 3.10 0 0 0 917 134.6L917 130.2Q917 129 926 129L1000 129L1000 60L0 60Z"/></svg></div>
+<svg class="blood" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+
+<header class="bar">
+  <a class="home" href="index.html">TvmanStudios</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open the menu"><span></span><span></span></button>
+  <nav id="menu" aria-label="Pages"><a href="index.html">Home</a><a href="monsters.html">Monsters</a><a href="modes.html">Gamemodes</a><a href="maps.html">Maps</a><a href="faq.html">FAQ</a><a class="button plain" data-link="discord" target="_blank" rel="noopener" hidden>Join the Discord</a></nav>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="paper log">
+    <h1>What changed here</h1>
+    <p class="sub">This list is only about the website. For news about the game, join <a data-link="discord" target="_blank" rel="noopener">our Discord</a>.</p>
+    <article class="group" id="v2-2"><div><h2>2.2</h2><p class="when">December 29, 2026</p></div><ul class="text"><li>Pages load faster on phones, with smaller pictures.</li><li>Every page has its own picture when you share a link.</li><li>Easier to use with a keyboard, and bigger things to tap.</li><li>The Privacy Policy and Terms stay up even when the site is down for repairs.</li></ul></article>
+    <article class="group" id="v2-1"><div><h2>2.1</h2><p class="when">December 29, 2026</p></div><ul class="text"><li>Added a Privacy Policy and Terms of Service.</li><li>Added this changelog.</li><li>Added a page for when the site is down for repairs.</li></ul></article>
+    <article class="group" id="v2-0"><div><h2>2.0</h2><p class="when">December 29, 2026</p></div><ul class="text"><li>Split the site into separate pages for monsters, gamemodes, maps and questions.</li><li>Added an FAQ.</li><li>New loading screen, and blood that pours down between pages.</li><li>New full-screen menu on phones, and you can swipe the TV to change monsters.</li><li>Buttons, links and text now match on every page.</li></ul></article>
+    <article class="group" id="v1-2"><div><h2>1.2</h2><p class="when">December 28, 2026</p></div><ul class="text"><li>Added buttons to our Discord.</li></ul></article>
+    <article class="group" id="v1-1"><div><h2>1.1</h2><p class="when">December 27, 2026</p></div><ul class="text"><li>The monsters on the TV move now.</li><li>Turned the lights off in the maps and gave you a flashlight.</li><li>The top of the page bleeds as you scroll.</li></ul></article>
+    <article class="group" id="v1-0"><div><h2>1.0</h2><p class="when">December 27, 2026</p></div><ul class="text"><li>The site went up, with the trailer, all five monsters and the countdown.</li></ul></article>
+  </section>
+
+</main>
+
+<footer>
+  <nav class="small" aria-label="Legal and changelog"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="changelog.html" aria-current=page>Changelog</a></nav>
+  <p>Made by TvmanStudios. Contains blood, gore, flashing lights and jump scares.</p>
+  <p>Wasted Gorillas is a fan game inspired by Gorilla Tag. It is not made by, endorsed by or connected to Another Axiom.</p>
+</footer>
+<script src="links.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
